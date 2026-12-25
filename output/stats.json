@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-24T02:37:15+0000",
+ "updated": "2026-12-25T02:36:15+0000",
  "sources_total": 521,
- "sources_ok": 510,
- "sources_failed": 11,
- "nodes_final": 1200,
+ "sources_ok": 511,
+ "sources_failed": 10,
+ "nodes_final": 903,
  "protocols": {
-  "ss": 486,
-  "vmess": 342,
-  "vless": 310,
-  "http": 57,
-  "socks5": 4,
-  "hysteria2": 1
+  "vless": 827,
+  "http": 52,
+  "vmess": 14,
+  "ss": 8,
+  "socks5": 1,
+  "trojan": 1
  },
- "fastest_ms": 8,
- "median_ms": 31
+ "fastest_ms": 9,
+ "median_ms": 39
 }
