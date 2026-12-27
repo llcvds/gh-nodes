@@ -1,5 +1,5 @@
 # 上游节点源清单  自动维护: python3 scripts/manage_sources.py --prune
-# 最后探测: 2026-12-20 22:56   可用 506 个 (已剔除 6 个失效)
+# 最后探测: 2026-12-27 23:22   可用 509 个 (已剔除 12 个失效)
 # 日期占位符: {Ymd} {Y}/{m}/{d} 等, 运行时按当天展开
 
 https://oss.oneclash.cc/{Y}/{m}/{Ymd}.txt
@@ -209,7 +209,6 @@ https://raw.githubusercontent.com/skxxxkx666/freeport-manifest/main/public/free/
 https://raw.githubusercontent.com/komoterdon/free-sub/main/sub.txt
 https://raw.githubusercontent.com/shaoyouvip/free/main/all.yaml
 https://raw.githubusercontent.com/vincent20240707/free-v2ray-nodes/main/nodes.txt
-https://raw.githubusercontent.com/hamedcode/port-based-v2ray-configs/main/detailed/ss/16233.txt
 https://raw.githubusercontent.com/Thordata/awesome-free-proxy-list/main/docs/data/clash/all.yaml
 https://raw.githubusercontent.com/Thordata/awesome-free-proxy-list/main/docs/data/clash/fast.yaml
 https://raw.githubusercontent.com/Thordata/awesome-free-proxy-list/main/docs/data/clash/high-anon.yaml
@@ -333,7 +332,6 @@ https://raw.githubusercontent.com/ninjastrikers/v2ray-configs/main/Sub15.txt
 https://raw.githubusercontent.com/ninjastrikers/v2ray-configs/main/Sub16.txt
 https://raw.githubusercontent.com/ninjastrikers/v2ray-configs/main/Sub17.txt
 https://raw.githubusercontent.com/ninjastrikers/v2ray-configs/main/Sub18.txt
-https://raw.githubusercontent.com/barry-far/V2ray-Config/main/Base64/Sub18_base64.txt
 https://raw.githubusercontent.com/nostalume/FreeNodes/main/nodes/kooker.yaml
 https://raw.githubusercontent.com/nostalume/FreeNodes/main/nodes/provider.yaml
 https://raw.githubusercontent.com/ninjastrikers/v2ray-configs/main/Sub19.txt
@@ -483,7 +481,6 @@ https://raw.githubusercontent.com/proxifly/free-proxy-list/main/proxies/all/data
 https://raw.githubusercontent.com/therealaleph/MasterHttpRelayVPN-RUST/main/assets/github-actions-tunnel/cloudflared-named.yml
 https://raw.githubusercontent.com/therealaleph/MasterHttpRelayVPN-RUST/main/assets/github-actions-tunnel/cloudflared-quick.yml
 https://raw.githubusercontent.com/therealaleph/MasterHttpRelayVPN-RUST/main/assets/github-actions-tunnel/ngrok.yml
-https://raw.githubusercontent.com/nostalume/FreeNodes/main/nodes/datiya.yaml
 https://raw.githubusercontent.com/Barabama/FreeNodes/main/config.yaml
 https://raw.githubusercontent.com/nostalume/FreeNodes/main/nodes/jichangx.yaml
 https://raw.githubusercontent.com/gfpcom/free-proxy-list/main/proxy-feed-candidates.json
@@ -491,16 +488,10 @@ https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/all-
 https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/all-verified/clash-0008.yaml
 https://raw.githubusercontent.com/hamedcode/port-based-v2ray-configs/main/detailed/ss/1081.txt
 https://raw.githubusercontent.com/hamedcode/port-based-v2ray-configs/main/detailed/ss/1202.txt
-https://raw.githubusercontent.com/hamedcode/port-based-v2ray-configs/main/detailed/ss/12882.txt
 https://raw.githubusercontent.com/Idolvpn/Automate-V2ray-Config-Collector/main/configs/vmess.txt
 https://raw.githubusercontent.com/nostalume/FreeNodes/main/nodes/au1rxx-clash.yaml
 https://raw.githubusercontent.com/nostalume/FreeNodes/main/nodes/au1rxx-v2ray.yaml
 https://raw.githubusercontent.com/hiddify/hiddify-app/main/assets/config_editor/config_field_docs.json
-https://raw.githubusercontent.com/cbusifabcap/daily_free_vpn/main/sub/Surfboard.yml
-https://raw.githubusercontent.com/cbusifabcap/daily_free_vpn/main/sub/Surge.yml
-https://raw.githubusercontent.com/cbusifabcap/daily_free_vpn/main/sub/sing-box.yml
-https://raw.githubusercontent.com/hamedcode/port-based-v2ray-configs/main/detailed/ss/10612.txt
-https://raw.githubusercontent.com/hamedcode/port-based-v2ray-configs/main/detailed/ss/1349.txt
 https://raw.githubusercontent.com/hamedcode/port-based-v2ray-configs/main/detailed/ss/19999.txt
 https://raw.githubusercontent.com/Idolvpn/Automate-V2ray-Config-Collector/main/configs/vless.txt
 https://raw.githubusercontent.com/shuaidaoya/FreeNodes/main/nodes/all.yaml
@@ -508,13 +499,8 @@ https://raw.githubusercontent.com/shuaidaoya/FreeNodes/main/nodes/base64.txt
 https://raw.githubusercontent.com/shuaidaoya/FreeNodes/main/nodes/history.yaml
 https://raw.githubusercontent.com/shuaidaoya/FreeNodes/main/nodes/mihomo.yaml
 https://raw.githubusercontent.com/open-web-security/open-suite/main/src/opensuite/intruder/lists/ssrf-targets.txt
-
-# ---- 自动发现 (discover) 新增 ----
-https://raw.githubusercontent.com/barry-far/V2ray-Config/main/Base64/Sub19_base64.txt
 https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/all-verified/clash-0009.yaml
 https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/all-verified/clash-0010.yaml
-https://raw.githubusercontent.com/hamedcode/port-based-v2ray-configs/main/detailed/ss/14384.txt
-https://raw.githubusercontent.com/hamedcode/port-based-v2ray-configs/main/detailed/ss/2057.txt
 https://raw.githubusercontent.com/hamedcode/port-based-v2ray-configs/main/detailed/ss/20700.txt
 https://raw.githubusercontent.com/hamedcode/port-based-v2ray-configs/main/detailed/ss/2083.txt
 https://raw.githubusercontent.com/Idolvpn/Automate-V2ray-Config-Collector/main/configs/country_GB.txt
@@ -525,3 +511,22 @@ https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/BLACK_SS_W
 https://raw.githubusercontent.com/WLget/V2Ray_configs_64/master/ConfigSub_list.txt
 https://raw.githubusercontent.com/kazeyukiro/3m-ui/main/docs/ai-install-prompt.en.txt
 https://raw.githubusercontent.com/kazeyukiro/3m-ui/main/docs/ai-install-prompt.zh.txt
+
+# ---- 自动发现 (discover) 新增 ----
+https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/Tunnels/Russia.txt
+https://raw.githubusercontent.com/hamedcode/port-based-v2ray-configs/main/detailed/ss/18173.txt
+https://raw.githubusercontent.com/hamedcode/port-based-v2ray-configs/main/detailed/ss/2095.txt
+https://raw.githubusercontent.com/hamedcode/port-based-v2ray-configs/main/detailed/ss/22.txt
+https://raw.githubusercontent.com/hamedcode/port-based-v2ray-configs/main/detailed/ss/2222.txt
+https://raw.githubusercontent.com/hamedcode/port-based-v2ray-configs/main/detailed/ss/2375.txt
+https://raw.githubusercontent.com/hamedcode/port-based-v2ray-configs/main/detailed/ss/28960.txt
+https://raw.githubusercontent.com/Idolvpn/Automate-V2ray-Config-Collector/main/configs/country_CA.txt
+https://raw.githubusercontent.com/Idolvpn/Automate-V2ray-Config-Collector/main/configs/country_DE.txt
+https://raw.githubusercontent.com/Idolvpn/Automate-V2ray-Config-Collector/main/configs/country_ES.txt
+https://raw.githubusercontent.com/Idolvpn/Automate-V2ray-Config-Collector/main/configs/country_IT.txt
+https://raw.githubusercontent.com/Idolvpn/Automate-V2ray-Config-Collector/main/configs/country_NL.txt
+https://raw.githubusercontent.com/nostalume/FreeNodes/main/nodes/fxrj.yaml
+https://raw.githubusercontent.com/Danialsamadi/v2go/main/Base64/Sub4_base64.txt
+https://raw.githubusercontent.com/Danialsamadi/v2go/main/Base64/Sub5_base64.txt
+https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/snippets/nodes_CN.meta.yml
+https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/master/snippets/nodes_CN.meta.yml
